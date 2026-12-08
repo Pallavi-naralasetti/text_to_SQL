@@ -37,8 +37,9 @@ I tested this against a normalized 6-table SaaS subscription database (`saas_ana
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/Pallavi-naralasetti/text_to_SQL.git](https://github.com/Pallavi-naralasetti/text_to_SQL.git)
+git clone https://github.com/Pallavi-naralasetti/text_to_SQL.git
 cd text_to_SQL
+```
 
 ### 2. Install Dependencies
 ```bash
